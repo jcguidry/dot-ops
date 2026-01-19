@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated data (can be regenerated)
+data/*.csv
+output/*.csv
+output/*.png
+output/*.md
+
+# Keep directory structure
+!data/.gitkeep
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
